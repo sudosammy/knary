@@ -15,7 +15,7 @@ import (
 )
 
 const (
-	VERSION       = "3.5.5"
+	VERSION       = "3.5.6"
 	GITHUB        = "https://github.com/sudosammy/knary"
 	GITHUBVERSION = "https://raw.githubusercontent.com/sudosammy/knary/master/VERSION"
 )
